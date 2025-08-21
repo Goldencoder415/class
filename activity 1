@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+        /* second lesson */
+        ul {
+            list-style-type: none;
+        }
+        li a {
+            text-decoration: none;
+            color: darkgreen;            font-size: 20px;
+            font-weight: 600;
+        }
+        h1, h2, h3, h4 {
+            text-decoration: none;
+            color: whitesmoke;            font-size: 20px;
+            font-weight: 600;
+        }
+        h2 {
+            background-color: darkgreen;
+        }
+         h3 {
+            background-color: darkgreen;
+        }
+         h4 {
+            background-color: darkgreen;
+        }
+        table {
+            background-color: darkgreen;
+            color: white;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid white;
+            padding: 8px 12px;
+        }
+        .s{
+            border: 20px solid rgb(50, 113, 50);
+            width: 150px;
+            height: 400px;
+            padding: 120px;
+            margin: 40px;
+            border-radius:10px;
+        }
+        h1{
+            text-align: center;
+            color: white;
+        }
+        p{
+            text-align: justify;
+        }
+        img{
+            border-radius: 80%;
+        }
+        .s:hover{
+            background-color: rgb(181, 255, 181);
+        }
+        .a{
+            /* starter */
+            border-radius: 5px;
+            /* Add a shadow to the image */
+            margin: 10px;
+            width: 400px;
+            box-shadow: 6px 0px 21px -3px #333333;
+        }
+        header{
+            grid-area: header;
+        }
+        nav{
+            grid-area: nav;
+            background-color: darkgreen;
+        }
+        #intro{
+            grid-area: intro;
+            background-color: rgb(78, 180, 78);
+            padding: 20px;
+        }
+        #main-content{
+            grid-area: main-content;
+            background-color: rgb(78, 180, 78);
+            padding: 20px;
+        }
+        footer{
+            grid-area: footer;
+            background-color: darkgreen;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: auto auto auto;
+            grid-template-areas:
+                'header header intro'
+                'nav nav main-content'
+                'footer footer footer';
+            grid-gap: 10px;
+            padding: 10px;
+        }
+        </style>
+    </head>
+    <body style="background-color: rgb(78, 180, 78);">
+        <div class="grid-container">
+        <header style="background-color: darkgreen;">
+            <h1>Mount caramel book club</h1>
+        </header>
+        <img src="ChatGPT Image Jul 31, 2025, 02_14_34 PM.png" height="230px">
+        <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Online resources</a></li>
+            <li><a href="#">Reading groups</a></li>
+            <li><a href="#">Contact us</a></li>
+        </ul>
+        </nav>
+        <div id="intro">
+        <h2>Welcome to our caramel book club</h2>
+        <p>The mount caramel book club is an online group of book readers in mount caramel school.</p>
+        </div>
+        <div id="main-content">
+        <h3>Meet our teachers</h3>
+        <h4>Ms Emma</h4>
+        <img src="teacher png 1.png" height="230px" />
+        <h4>Ms Caroline</h4>
+        <img src="teacher png 2.avif" height="230px" width="230px" />
+        <p>She teaches secondary and high school kids. She has a Masters of Arts.</p>
+        </div>
+        <h2>Book review</h2>
+        <h3>Alice in Wonderland</h3>
+        <p><strong>Amit:</strong> <q>I love reading this. A must read for everyone.</q></p>
+        <video width="230px" height="230px" controls>
+            <source src="tmp.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <p><strong>Harry:</strong> <q>So interesting, I am enjoying it.</q></p>
+        <b>Woman in the Window</b> by <em>AJ. Finn</em><br>
+        <b>Stand by Me</b> by <em>S.D Robertson</em><br>
+        <b>One in a Million</b> by <em>Lindsy Kelk</em><br>
+        <b>for more information ask our friend AI Chat ChatGPT</b>
+        <a href="https://chat.openai.com/" target="_blank">Open ChatGPT</a>
+        <div class="s">
+        <h2>book club</h2>
+        <icenter>  <img src= "books my.png"  width="230px">
+        </icenter>
+        <p>books are best for us because they refresh our mind </p>
+        </div>
+        <h2>Opening time</h2>
+        <table>
+            <tr><th>Day</th><th>Time</th></tr>
+            <tr><td>Monday</td><td>11am till 3pm</td></tr>
+            <tr><td>Tuesday</td><td>11am till 3pm</td></tr>
+            <tr><td>Wednesday</td><td>11am till 3pm</td></tr>
+            <tr><td>Thursday</td><td>11am till 3pm</td></tr>
+            <tr><td>Friday</td><td>11am till 1pm</td></tr>
+            <tr><td>Saturday</td><td>11am till 1pm</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <b>for more information click on this link </b><br>
+        <a href="https://www.youtube.com/watch?v=tzpD9ZPYSSo"target="_blank">Open YouTube</a>
+        <h2>Contact us</h2>
+        <footer style="background-color: darkgreen; color: white;">
+        <p>Phone no: 03336417662</p>
+        <address>36th Main, Palm Road, Bahawalpur</address>
+        </footer>
+    </div>
+        <p>For more information, visit our <a href="https://www.mountcarmel.in/">website</a>.</p>
+    </body>
+</html>
